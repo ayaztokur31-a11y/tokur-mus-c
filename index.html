@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOKUR MUSIC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🎵 TOKUR MUSIC</div>
+  <p>Music is everywhere</p>
+</header>
+
+<main>
+  <section class="player">
+    <div class="cover">♫</div>
+    <h2 id="songTitle">Şarkı seçilmedi</h2>
+    <p id="songArtist">TOKUR MUSIC</p>
+
+    <audio id="audio"></audio>
+
+    <input type="range" id="progress" value="0" min="0" max="100">
+
+    <div class="times">
+      <span id="currentTime">0:00</span>
+      <span id="duration">0:00</span>
+    </div>
+
+    <div class="controls">
+      <button onclick="previousSong()">⏮</button>
+      <button class="play" onclick="togglePlay()" id="playButton">▶</button>
+      <button onclick="nextSong()">⏭</button>
+    </div>
+  </section>
+
+  <section class="library">
+    <h2>🎧 Şarkı Listesi</h2>
+    <input type="text" id="search"
+    placeholder="Şarkı veya sanatçı ara...">
+
+    <div id="songList"></div>
+  </section>
+</main>
+
+<footer>
+  © 2026 TOKUR MUSIC
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
