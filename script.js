@@ -135,6 +135,9 @@ let current = -1;
 
 // Her şarkıya kendi yasal ses dosyasının adresini ekleyebilirsin.
 const audioFiles = {};
+audioFiles[0] = "muzikler/01.mp3";
+audioFiles[1] = "muzikler/02.mp3";
+audioFiles[2] = "muzikler/03.mp3";
 
 function showSongs(filter = "") {
   list.innerHTML = "";
